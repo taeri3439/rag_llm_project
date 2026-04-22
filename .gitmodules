@@ -1,0 +1,6 @@
+[submodule "backend"]
+	path = backend
+	url = https://github.com/GiJeongCho/rag_llm_backend.git
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/GiJeongCho/rag_llm_front.git
